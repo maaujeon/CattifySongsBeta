@@ -1,0 +1,51 @@
+[
+    { 
+        "titulo": "Teka", 
+        "artista": "DJ Snake", 
+        "archivo": "DJ Snake - Teka.mp3", 
+        "color": "#e67e22",
+        "portada": "https://via.placeholder.com/300/e67e22/ffffff?text=DJ+Snake"
+    },
+    { 
+        "titulo": "Si Antes Te Hubiera Conocido", 
+        "artista": "KAROL G", 
+        "archivo": "KAROL G - Si Antes Te Hubiera Conocido.mp3", 
+        "color": "#3498db",
+        "portada": "https://via.placeholder.com/300/3498db/ffffff?text=KAROL+G"
+    },
+    { 
+        "titulo": "LOS CUADROS", 
+        "artista": "Peso Pluma", 
+        "archivo": "Peso Pluma - LOS CUADROS.mp3", 
+        "color": "#2c3e50",
+        "portada": "https://via.placeholder.com/300/2c3e50/ffffff?text=Peso+Pluma"
+    },
+    { 
+        "titulo": "Me Porto Bonito", 
+        "artista": "Bad Bunny", 
+        "archivo": "Bad Bunny - Me Porto Bonito.mp3", 
+        "color": "#f1c40f",
+        "portada": "https://via.placeholder.com/300/f1c40f/ffffff?text=Bad+Bunny"
+    },
+    { 
+        "titulo": "What is Love", 
+        "artista": "TWICE", 
+        "archivo": "TWICE - What is Love.mp3", 
+        "color": "#fd79a8",
+        "portada": "https://via.placeholder.com/300/fd79a8/ffffff?text=TWICE"
+    },
+    { 
+        "titulo": "Gimme More", 
+        "artista": "Britney Spears", 
+        "archivo": "01 Britney Spears - Gimme More.mp3", 
+        "color": "#6c5ce7",
+        "portada": "https://via.placeholder.com/300/6c5ce7/ffffff?text=Britney+Spears"
+    },
+    { 
+        "titulo": "I Wonder", 
+        "artista": "Kanye West", 
+        "archivo": "Kanye West - I Wonder.mp3", 
+        "color": "#a29bfe",
+        "portada": "https://via.placeholder.com/300/a29bfe/ffffff?text=Kanye+West"
+    }
+]
